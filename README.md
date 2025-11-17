@@ -1,16 +1,19 @@
-## Hi there 👋
+# 👋 Hey, I'm AngryPicasso
 
-<!--
-**AngryPicasso/AngryPicasso** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm learning Python and building my foundations in Data Science and Machine Learning.  
+Right now I'm working through the *Python for Everybody* specialization and uploading my exercises as I go.
 
-Here are some ideas to get you started:
+### 🔧 What I'm exploring
+- Python fundamentals  
+- Working with files, web data, and APIs  
+- Data cleaning and basic analysis  
+- A slow climb toward machine learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 Current Repositories
+- *python-for-everybody* – course exercises, neatly organized  
+- More small Python projects coming soon
+
+### 🎯 Goals
+- Build clean, readable Python code  
+- Learn enough data science to start real projects  
+- Become comfortable with Git and GitHub workflows
